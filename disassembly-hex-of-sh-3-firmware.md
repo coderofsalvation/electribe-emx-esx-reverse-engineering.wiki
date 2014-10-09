@@ -1,0 +1,1 @@
+see [here](https://github.com/coderofsalvation/electribe-emx-esx-reverse-engineering/tree/master/doc)
