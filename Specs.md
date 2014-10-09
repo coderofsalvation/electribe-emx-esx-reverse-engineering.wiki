@@ -1,5 +1,3 @@
-# Specs
-
 So far this is known:
 
 * power: AC9V adaptor 3000ma 
