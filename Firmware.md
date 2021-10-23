@@ -27,6 +27,7 @@ Probably the most easiest/interesting starting point is the cpu chip.
 Interestingly enough the EMX's cpu firmware contains 4% empty space, which leaves room for additional code. The ESX's cpu firmware sadly doesn't, so optimization/deletion of code would be needed.
 
 https://www.korg.com/us/support/download/software/1/104/3320/ is the latest official firmware for the ESX (V102), containing these files:
+
 ESX0101F.BFS - assumed to be the CPU firmware
 
 ESX0102D.BDS - assumed to be the DSP firmware
