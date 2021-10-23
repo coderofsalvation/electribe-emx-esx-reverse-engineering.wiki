@@ -28,7 +28,9 @@ Interestingly enough the EMX's cpu firmware contains 4% empty space, which leave
 
 https://www.korg.com/us/support/download/software/1/104/3320/ is the latest official firmware for the ESX (V102), containing these files:
 ESX0101F.BFS - assumed to be the CPU firmware
+
 ESX0102D.BDS - assumed to be the DSP firmware
+
 ESX0102N.BSS - assumed to be the PCM data
 
 For the contents of these files, see https://github.com/coderofsalvation/electribe-emx-esx-reverse-engineering/wiki/Binwalk-results
