@@ -1,14 +1,14 @@
 So far this is known:
 
-* power: AC9V adaptor 3000ma 
-* 16 bit -> ESX/EMX processor: hitachi SH-3 7709S
-* 16 bit -> DSP chip: uPD77213, 120 mhz, 32x16bit rom, 18x16bit ram
-* 16 bit -> SRAM 2Mbit chip (256k x 16bit) 
-* 32bit -> ESX SDRAM: 128Mbit, (8Mx16) x2 max 512Mbit = 256Mbit(x16) x2 for patterns, song,global,work,midi
-* 32bit -> EMX SDRAM: 64Mbit, (4Mx16) x2 
-* LCD: NJU6468 
-* 8 bit -> boot flash chip: 4MB Flash, 8 bit (IC15 see page 2 on service manual)
-* 8 bit -> Nan Flash USER BACKUP (EMX: 128Mbit) (ESX: 256Mbit) (probably storage settings when power on/off)
-* 8 bit -> smartmedia user backup (4MB till 128MB)
+* Power: 9V AC, 3A
+* ESX/EMX processor: Hitachi SH-3 7709S (Renesas HD6417709S), 133MHz, 32 bit bus interface, 26 bus address lines
+* DSP: NEC uPD77213, 120 MHz
+* DSP RAM: T15V2M16B, 2Mbit SRAM (256K x 16bit), 16 bit bus interface
+* EMX SDRAM: 2x EM638165TS or V54C365164VE, 64Mbit (4Mx16), 32 bit bus interface (16 bit per chip)
+* ESX SDRAM: 2x ???, 128Mbit (8Mx16), 32 bit bus interface (16 bit per chip)
+* Boot flash: 4MBit, 8 bit bus interface (IC15 on page 2 of the service manual)
+* NAND flash: TC58128AFT (EMX, 128Mbit) or TC58256AFT (ESX, 256Mbit), 8 bit bus interface
+* SmartMedia/SD: 8 bit bus interface, SM: up to 128MB, SD: up to 32GB
+* LCD controller: NJU6468 attached to custom LCD
 
-for more see the [service manual](https://github.com/coderofsalvation/electribe-emx-esx-reverse-engineering/blob/master/doc/EMX_ESX_Service_Manual.pdf)
+For more see the [service manual](https://github.com/coderofsalvation/electribe-emx-esx-reverse-engineering/blob/master/doc/EMX_ESX_Service_Manual.pdf)
