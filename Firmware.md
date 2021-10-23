@@ -31,7 +31,7 @@ ESX0101F.BFS - assumed to be the CPU firmware
 ESX0102D.BDS - assumed to be the DSP firmware
 ESX0102N.BSS - assumed to be the PCM data
 
-The format of these files is currently unknown, so it would be beneficial to compare them to older versions or EMX versions. The content suggests that the payload is obscured in an unknown manner.
+For the contents of these files, see https://github.com/coderofsalvation/electribe-emx-esx-reverse-engineering/wiki/Binwalk-results
 
 # Debugging
 
